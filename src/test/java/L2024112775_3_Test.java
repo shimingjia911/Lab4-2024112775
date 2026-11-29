@@ -22,7 +22,7 @@ class L2024112775_3_Test {
         int[] nums = {1, 2, 4, 8};
         List<Integer> result = new Solution3().largestDivisibleSubset(nums);
 
-        assertEquals(List.of(1, 2, 4, 9), result);
+        assertEquals(List.of(1, 2, 4, 8), result);
     }
 
     @Test
